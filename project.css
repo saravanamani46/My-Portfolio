@@ -1,0 +1,175 @@
+html, body
+{
+    min-height: 100%;
+    margin: 0;
+    scroll-behavior: smooth;
+    scroll-padding-top: 70px; /* Account for navbar height */
+}
+body
+{
+   background-image: linear-gradient(to bottom, #0f172a, black);
+   background-repeat: no-repeat;
+   background-attachment: fixed;
+}
+
+#particleCanvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1; /* Puts the animation behind your text/content */
+}
+
+h1 { color: white; text-align: center; padding-top: 150px; }
+h2 { color: white; text-align: center; }
+h3 { color: white; max-width: 1000px; margin: 20px auto; padding: 0 40px; font-size: 28px; }
+h4 { color: white; max-width: 1000px; margin: 10px auto; padding: 0 40px; font-size: 21px; }
+p  { color: white; max-width: 1000px; margin: auto; padding: 0 40px; line-height: 1.6; font-size: 18px; }
+
+nav
+{
+    background-color: #0f172a;
+    padding: 15px 20px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+nav a
+{
+    color: #00a8ff;
+    text-decoration: none;
+    margin-left: 20px;
+    font-weight: bold;
+}
+
+section
+{
+    padding-top: 40px;
+    padding-bottom: 20px;
+}
+
+.nav-link
+{
+   color: #00a8ff;
+   text-decoration: none;
+   font-size: 24px;
+   font-weight: bold;
+   text-transform: uppercase;
+   letter-spacing: 1px;
+   display: inline-block;
+   transition: all 0.3s ease-in-out;
+}
+.nav-link:hover
+{
+   text-shadow: 0 0 5px #fff, 0 0 15px #00bbaa, 0 0 30px #00bbaa;
+   transform: scale(1.05);
+}
+
+.experience
+{  
+   display: flex;
+   align-items: flex-start;
+   gap: 20px;
+   color: white;
+   font-size: 18px;
+   max-width: 1000px;
+   margin: 20px auto;
+}
+.logo1 { width: 150px; height: 150px; object-fit: contain; margin-top: -30px;}
+.exp-text { display: flex; flex-direction: column; gap: 35px; }
+.job h3 { font-size: 18px; margin: 0; padding: 0; }
+
+.Skills { max-width: 1000px; margin: 10px auto; padding: 0 40px; }
+.skill-item { display: flex; align-items: center; gap: 20px; margin-bottom: 20px; }
+.logo { height: auto; display: block; object-fit: contain; }
+.logo-tiny { width: 45px; }
+.logo-small { width: 60px; }
+.logo-moderate { width: 90px; }
+.logo-medium { width: 100px; margin-left: -25px; }
+.logo-large { width: 150px; margin-left: -25px;}
+
+.Embedded_software, .SOC, .Projects, .Research_paper { margin-top: 20px; }
+
+.isolated-teal-glow-btn {
+        display: inline-block !important;
+        padding: 14px 35px !important;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+        font-size: 16px !important;
+        font-weight: 600 !important;
+        color: #ffffff !important;
+        background-color:  #0f172a !important; /* Your custom color */
+        /* Smooth subtle gradient blending from #00bbaa to a slightly deeper teal */
+        #background-image: linear-gradient(135deg, #00bbaa 0%, #00998a 100%) !important; 
+        border: none !important;
+        border-radius: 50px !important; 
+        text-decoration: none !important;
+        text-align: center !important;
+        cursor: pointer !important;
+        letter-spacing: 0.5px !important;
+        #margin-left: 240px;
+        margin: 30px 240px;
+        
+        /* Initial subtle shadow */
+        box-shadow: 0 4px 15px rgba(0, 187, 170, 0.2) !important;
+        /* Smooth 0.3-second transition for the glow */
+        transition: all 0.3s ease-in-out !important;
+    }
+
+    /* The Teal Glow Hover Effect */
+    .isolated-teal-glow-btn:hover {
+        transform: translateY(-2px) !important;
+        color: #ffffff !important;
+        
+        /* Multi-layered glow using your hex color with varying opacities */
+        box-shadow: 0 0 12px rgba(0, 187, 170, 0.7), 
+                    0 0 25px rgba(0, 187, 170, 0.5), 
+                    0 0 35px rgba(0, 187, 170, 0.3) !important;
+    }
+
+    .isolated-teal-glow-btn:active {
+        transform: translateY(1px) !important;
+        box-shadow: 0 0 12px rgba(0, 187, 170, 0.4) !important;
+    }
+
+
+.isolated-teal-glow-btn_2 {
+        display: inline-block !important;
+        padding: 14px 35px !important;
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif !important;
+        font-size: 16px !important;
+        font-weight: 600 !important;
+        color: #ffffff !important;
+        background-color:  #0f172a !important; /* Your custom color */
+        /* Smooth subtle gradient blending from #00bbaa to a slightly deeper teal */
+        #background-image: linear-gradient(135deg, #00bbaa 0%, #00998a 100%) !important; 
+        border: none !important;
+        border-radius: 50px !important; 
+        text-decoration: none !important;
+        text-align: center !important;
+        cursor: pointer !important;
+        letter-spacing: 0.5px !important;
+        margin: 30px 240px;
+        
+        /* Initial subtle shadow */
+        box-shadow: 0 4px 15px rgba(0, 187, 170, 0.2) !important;
+        /* Smooth 0.3-second transition for the glow */
+        transition: all 0.3s ease-in-out !important;
+    }
+
+    /* The Teal Glow Hover Effect */
+    .isolated-teal-glow-btn_2:hover {
+        transform: translateY(-2px) !important;
+        color: #ffffff !important;
+        
+        /* Multi-layered glow using your hex color with varying opacities */
+        box-shadow: 0 0 12px rgba(0, 187, 170, 0.7), 
+                    0 0 25px rgba(0, 187, 170, 0.5), 
+                    0 0 35px rgba(0, 187, 170, 0.3) !important;
+    }
+
+    .isolated-teal-glow-btn_2:active {
+        transform: translateY(1px) !important;
+        box-shadow: 0 0 12px rgba(0, 187, 170, 0.4) !important;
+    }

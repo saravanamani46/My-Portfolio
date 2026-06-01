@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="stylesheet" href="project.css">
+</head>
+<body>
+
+<canvas id="particleCanvas"></canvas>
+<nav>
+    <a href="#about">About</a>
+    <a href="#work_experience">Work Experience</a>
+    <a href="#skills">Skills</a>
+    <a href="#Projects">Projects</a>
+    <a href="#research_paper">Research Paper</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<h1>Saravanamani C S</h1>
+<h2>Embedded Software Engineer</h2>
+
+<section id="about">
+    <h3><span class="nav-link">About</span></h3>
+    <p>I am an Embedded Software Engineer with 3 years of experience in embedded driver development for infotainment systems. My work primarily focuses on Linux kernel and device driver development, with hands-on expertise in display and touchscreen drivers, Linux input subsystem, hardware-level debugging, and driver integration. I have strong programming skills in C and practical experience working close to hardware on performance-critical embedded systems.</p>
+</section>
+
+<section id="work_experience">
+    <h3><span class="nav-link">Work experience</span></h3>
+    <div class="experience">
+        <img src="B.png" alt="BGSW" class="logo1">
+        <div class="exp-text">
+             <div class="job">
+                 <h3>Student Trainee | February 2023 - May 2023</h3>
+             </div>
+             <div class="job">
+                 <h3>Associate Software Engineer | July 2023 - Present</h3>
+             </div>
+         </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h3><span class="nav-link">Skills</span></h3>
+    <h4>Programming languages and Development tools</h4>
+    <div class="Skills">
+       <div class="skill-item">  
+         <img src="C.png" alt="C" class="logo logo-tiny">
+         <img src="git2.png" alt="git" class="logo logo-large">
+       </div>
+       <div class="skill-item">
+         <img src="C++.png" alt="C++" class="logo logo-small">
+         <img src="github.png" alt="github" class="logo logo-large">
+       </div>
+       <div class="skill-item">
+         <img src="python.png" alt="python" class="logo logo-small">
+         <img src="jira.png" alt="jira" class="logo logo-large">
+       </div>     
+       <div class="skill-item">
+         <img src="linux.png" alt="linux" class="logo logo-small">
+         <img src="Arduino.png" alt="arduino" class="logo logo-moderate">
+       </div>     
+       <div class="skill-item">
+         <img src="Rust_white.png" alt="rust" class="logo logo-medium">
+         <img src="VS_code1.png" alt="vs code" class="logo logo-medium">
+       </div>
+    </div>
+
+    <div class="Embedded_software">
+         <h4>Embedded software</h4>
+         <p>Device drivers | Linux subsystem | Yocto | QNX | Baremetal Programming | Gtest | Kunit test</p>
+    </div>
+
+    <div class="SOC">
+         <h4>SOC and microcontrollers worked</h4>
+         <p>SA8295 | STM32F401RE | Atmega328p | ESP32</p> 
+    </div>
+</section>
+
+<section id="Projects">
+    <h3><span class="nav-link">Projects</span></h3>
+    <div class="Projects">
+       <div class="Project_details">
+         <p>1. Driver development for displays used in infotainment system</p>
+         <p>2. Linux device driver development for touchscreen for infotainment system</p>
+         <p>3. Machine Learning based speed and direction controlled robot</p>
+         <p>4. Amphibious robot to clean waste in water and land</p>
+      </div>
+    </div>
+</section>
+
+<section id="research_paper">
+    <h3><span class="nav-link">Research Paper</span></h3>
+    <div class="Research_paper">
+       <div class="research_paper_logo">
+         <p>1. Review on stock checking robots</p>
+         <a href="https://pubs.aip.org/aip/acp/article-abstract/3035/1/020013/3268217/Latest-technologies-in-stock-checking-robot?redirectedFrom=PDF" target="_blank" class="isolated-teal-glow-btn">              Link to paper
+         </a> 
+         
+         <p>2. Research on Automatic Bio medical waste segregation machine</p>
+         <a href="https://ieeexplore.ieee.org/abstract/document/9785342" target="_blank" class="isolated-teal-glow-btn">
+              Link to paper
+         </a> 
+       </div> 
+    </div>
+</section>
+
+<section id="contact">
+    <h3><span class="nav-link">Contact</span></h3>
+    <a href="https://eur03.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.linkedin.com%2Fin%2F4620%3Futm_source%3Dshare_via%26utm_content%3Dprofile%26utm_medium%3Dmember_android&data=05%7C02%7CS.SaravanamaniC%40in.bosch.com%7Cd93b8264542647cb815008debd8130c4%7C0ae51e1907c84e4bbb6d648ee58410f4%7C0%7C0%7C639156559724740221%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=rAWbJX8DV0T8uHx1jPZDr9CS0POqLGbMYWrFa995I8k%3D&reserved=0" target="_blank" class="isolated-teal-glow-btn_2">
+              Linkedin
+    </a>
+
+    <a  class="isolated-teal-glow-btn_2">cssaravanamani@gmail.com</a>
+
+</section>
+
+<div style="height: 60vh;"></div>
+
+<script>
+        const canvas = document.getElementById('particleCanvas');
+        const ctx = canvas.getContext('2d');
+
+        // Match canvas dimensions to the browser window
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+
+        // Particle configuration array
+        const particlesArray = [];
+        const numberOfParticles = 75; // Adjust this number to add more or fewer dots
+
+        // Particle Object Blueprints
+        class Particle {
+            constructor() {
+                this.x = Math.random() * canvas.width;
+                this.y = Math.random() * canvas.height;
+                this.size = Math.random() * 3 + 1; // Random radius size between 1px and 4px
+                
+                // Random speeds: speeds up or slows down the movement
+                // (Math.random() - 0.5) allows for both positive and negative directions
+                this.speedX = (Math.random() - 0.5) * 1.5; 
+                this.speedY = (Math.random() - 0.5) * 1.5; 
+            }
+
+            // Method to update particle position
+            update() {
+                this.x += this.speedX;
+                this.y += this.speedY;
+
+                // Collision Check: Bounce off left/right walls
+                if (this.x + this.size > canvas.width || this.x - this.size < 0) {
+                    this.speedX = -this.speedX;
+                }
+                // Collision Check: Bounce off top/bottom walls
+                if (this.y + this.size > canvas.height || this.y - this.size < 0) {
+                    this.speedY = -this.speedY;
+                }
+            }
+
+            // Method to draw the particle on canvas
+            draw() {
+                ctx.fillStyle = 'rgba(59, 130, 246, 0.7)'; // Soft translucent neon blue color
+                ctx.beginPath();
+                ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+                ctx.fill();
+            }
+        }
+
+        // Initialize particles loop
+        function init() {
+            for (let i = 0; i < numberOfParticles; i++) {
+                particlesArray.push(new Particle());
+            }
+        }
+        init();
+
+        // Animation Loop running at 60fps
+        function animate() {
+            // Clear the canvas every frame to draw particles in their new positions
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            
+            // Loop through all particles to update and draw them
+            for (let i = 0; i < particlesArray.length; i++) {
+                particlesArray[i].update();
+                particlesArray[i].draw();
+            }
+            
+            // Recursively loop the animation safely
+            requestAnimationFrame(animate);
+        }
+        animate();
+</script>
+
+</body>
+</html>
